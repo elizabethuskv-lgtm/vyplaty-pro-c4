@@ -11,3 +11,7 @@
 *.log
 .DS_Store
 Thumbs.db
+
+# Obsidian: локальное состояние хранилища
+knowledge/.obsidian/workspace.json
+knowledge/.obsidian/workspace-mobile.json
